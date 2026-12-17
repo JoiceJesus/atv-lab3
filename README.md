@@ -5,7 +5,9 @@ Objetivo: desenvolver uma aplicação mobile para organizar compras.
 - Dificuldade de organizar compras
 - Esquecimento de produtos
 - Falta de controle sobre itens comprados e pendentes
-**Solução: ** uma lista digital simples e acessível
+  
+#Solução
+uma lista digital simples e acessível
 
 #Tecnologias utilizadas
 - React Native: desenvolvimento mobile
@@ -32,6 +34,8 @@ Objetivo: desenvolver uma aplicação mobile para organizar compras.
 - Persistência dos produtos
 - Validação das requisições
 - Controle de acesso por token
+
+#OBS: Antes de executar o app, auterar o endereço IP, entre no powershel e verifique seu IPv4, troque no arquivo api.ts na pasta services.
 
   #Apresentar o fluxo
 1. Criar uma conta.
